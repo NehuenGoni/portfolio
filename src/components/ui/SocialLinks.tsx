@@ -3,7 +3,7 @@
 const socials = [
   {
     name: "GitHub",
-    url: "https://github.com/nehuen",
+    url: "https://github.com/NehuenGoni",
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"

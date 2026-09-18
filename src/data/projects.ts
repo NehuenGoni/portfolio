@@ -82,7 +82,7 @@ export const projects: Project[] = [
     demoUrl: "https://www.kmcomputacion.com.ar",
     repoUrl: "https://github.com/NehuenGoni/kmweb",
     featured: true,
-    image: "https://image.thum.io/get/https://www.kmcomputacion.com.ar",
+    image: "/image.png",
   },
   {
     id: "ecommerce",

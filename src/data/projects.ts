@@ -40,10 +40,10 @@ export const projects: Project[] = [
     descriptionKey: "projects.items.trickApp.description",
     techStack: ["TypeScript", "React", "Node.js", "Express"],
     category: "fullstack",
-    demoUrl: "https://qatrickapp.netlify.app/dashboard",
+    demoUrl: "https://trick-app.com/",
     repoUrl: "https://github.com/NehuenGoni/trickApp",
     featured: false,
-    image: "https://image.thum.io/get/https://qatrickapp.netlify.app",
+    image: "https://image.thum.io/get/https://trick-app.com/",
   },
   {
     id: "portfolio",

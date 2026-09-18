@@ -69,6 +69,14 @@
       "kmComputacionWeb": {
         "title": "KM Computación Website",
         "description": "Corporate website for KM Computación, a technology store in Grand Bourg, Argentina. Features a product catalog, repair services, networking/CCTV installation, and a contact form. Built with React, Vite, and static site generation (vite-react-ssg)."
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "description": "Online store built with Next.js and TypeScript, with a custom backend containerized with Docker."
+      },
+      "amandaHome": {
+        "title": "Amanda Home",
+        "description": "Shop management system with stock control, built to manage a home goods store."
       }
     }
   },

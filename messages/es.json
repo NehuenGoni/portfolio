@@ -69,6 +69,14 @@
       "kmComputacionWeb": {
         "title": "Sitio Web KM Computación",
         "description": "Sitio web institucional para KM Computación, tienda de tecnología en Grand Bourg, Buenos Aires. Incluye catálogo de equipos y accesorios, servicio técnico, instalación de redes y CCTV, y formulario de contacto. Construido con React, Vite y generación de sitio estático (vite-react-ssg)."
+      },
+      "ecommerce": {
+        "title": "E-commerce",
+        "description": "Tienda online desarrollada con Next.js y TypeScript, con backend propio containerizado con Docker."
+      },
+      "amandaHome": {
+        "title": "Amanda Home",
+        "description": "Sistema de gestión para comercio con control de stock, pensado para administrar una tienda de artículos para el hogar."
       }
     }
   },
